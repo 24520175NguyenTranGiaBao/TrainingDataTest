@@ -1,0 +1,32 @@
+
+REGIME CLUSTERING SUMMARY
+=========================
+
+Dataset: smart_city_energy_dataset.csv
+Số dòng gốc: 72,960
+Số ngày đủ dữ liệu: 1520
+
+PHƯƠNG PHÁP 1: RULE-BASED
+-------------------------
+Phân cụm theo logic:
+Regime_RuleBased
+Summer_Normal         437
+Weekday_Transition    363
+Weekend_Other         257
+Winter                257
+Weekend_Summer        164
+Holiday                42
+
+PHƯƠNG PHÁP 2: K-MEANS (K=5)
+--------------------------------------
+Phân cụm theo Daily Profile + Features:
+Regime_KMeans
+Summer            701
+Weekend_Summer    418
+Winter            359
+Holiday_Summer     42
+
+FILES ĐÃ TẠO:
+- smart_city_with_regimes.csv (file chính với labels)
+- regimes_rule_based/*.csv (tách theo Rule-Based)
+- regimes_kmeans/*.csv (tách theo K-Means)
